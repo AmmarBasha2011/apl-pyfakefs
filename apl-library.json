@@ -1,0 +1,18 @@
+{
+  "name": "pyfakefs",
+  "version": "1.0.0",
+  "title": "مكتبة pyfakefs للغة APL",
+  "description": "نظام ملفات وهمي للاختبار. كلمات عربية للغة APL تلف حزمة pyfakefs.",
+  "entry": "pyfakefs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyfakefs"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyfakefs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyfakefs"
+}
