@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة pyfakefs للغة APL
 
 نظام ملفات وهمي للاختبار. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyfakefs`.
